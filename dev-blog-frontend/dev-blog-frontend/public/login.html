@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Iniciar sesión</title>
+  <link rel="icon" href="/img/sticker-star.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Nunito:wght@500;600;700;800&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="login-page">
+  <main class="lg">
+    <div class="lg-art"><img src="/img/login-faro.jpg" alt=""></div>
+
+    <div class="lg-form">
+      <a class="lg-logo" href="/"><span class="mini"><img id="lgAvatar" src="/img/sticker-cloud.svg" alt=""></span><span id="lgTitle">Mi dev-blog</span></a>
+      <h1 id="lgHead">¡Hola de nuevo!</h1>
+      <p class="sub" id="lgSub">Escribe tus datos para continuar</p>
+
+      <form id="form" novalidate>
+        <div class="ufield" id="nameWrap" hidden>
+          <label for="name">Nombre</label>
+          <input id="name" type="text" maxlength="40" autocomplete="name" placeholder="Cómo quieres que te vean">
+        </div>
+        <div class="ufield">
+          <label for="email">Correo</label>
+          <input id="email" type="email" maxlength="120" autocomplete="email" required>
+        </div>
+        <div class="ufield">
+          <label for="pw">Contraseña</label>
+          <input id="pw" type="password" maxlength="100" autocomplete="current-password" required>
+          <button type="button" class="eye" id="eye" aria-label="Mostrar contraseña"></button>
+        </div>
+        <div class="lg-opts"><input type="checkbox" id="remember" checked><label for="remember">Recordarme en este equipo</label></div>
+        <p class="form-error" id="err" role="alert"></p>
+        <button class="btn wide" id="go" type="submit">Entrar</button>
+      </form>
+
+      <p class="lg-switch" id="switch"></p>
+      <a class="lg-back" href="/">Volver al blog</a>
+    </div>
+  </main>
+
+  <script src="/js/config.js"></script>
+  <script src="/js/common.js"></script>
+  <script src="/js/login.js"></script>
+</body>
+</html>

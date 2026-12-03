@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mi dev-blog</title>
+  <meta name="description" content="Notas, apuntes y proyectos de mi carrera">
+  <link rel="icon" href="/img/sticker-star.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Nunito:wght@500;600;700;800&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body data-page="home">
+  <div class="app">
+    <aside class="side" id="side" aria-label="Menú"></aside>
+    <main class="main home">
+      <div class="stage">
+        <div class="col">
+          <article class="surface now" id="now"><p class="notice">Cargando…</p></article>
+          <article class="surface" id="sobre-mi"></article>
+          <article class="surface" id="recent"></article>
+        </div>
+        <div class="vinyl-wrap" aria-hidden="true">
+          <div class="vinyl-ring"></div>
+          <img class="vinyl" src="/img/vinyl.webp" alt="">
+          <div class="vinyl-time" id="vinylTime"></div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="/js/config.js"></script>
+  <script src="/js/common.js"></script>
+  <script src="/js/shell.js"></script>
+  <script src="/js/home.js"></script>
+</body>
+</html>

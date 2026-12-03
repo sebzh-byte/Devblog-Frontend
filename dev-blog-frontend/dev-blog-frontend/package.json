@@ -1,0 +1,13 @@
+{
+  "name": "dev-blog-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Frontend público del dev-blog (inicio, notas, publicación, comentarios). Consume la API de dev-blog-api-cms.",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
